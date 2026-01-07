@@ -1,1 +1,2 @@
-create schema demo_db;
+-- create - DDL
+-- create schema prac_db;
